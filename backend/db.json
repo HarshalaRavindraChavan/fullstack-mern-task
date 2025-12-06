@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": 1764991627849,
+      "fullname": "Harshala Chavan",
+      "email": "harshalachavan55@gmail.com",
+      "mobile": "8010333958",
+      "password": "12345678",
+      "file": "1765000322218-images.jpg"
+    },
+    {
+      "id": 1764992668904,
+      "fullname": "Dnyaneshwar Jadhav",
+      "email": "dj7028@gmail.com",
+      "mobile": "7028996365",
+      "password": "123456785",
+      "file": "1765000333272-team-sinlge.jpg"
+    },
+    {
+      "id": 1764998519758,
+      "fullname": "Harshala Chavan",
+      "email": "harshalachavan55@gmail.com",
+      "mobile": "8010333958",
+      "password": "12345678",
+      "file": "1765000341750-images.jpg"
+    },
+    {
+      "id": 1764999548533,
+      "fullname": "abc",
+      "email": "abc123@gmail.com",
+      "mobile": "8010333958",
+      "password": "12345678",
+      "file": "1764999548532-istockphoto-1394440950-612x612.jpg"
+    },
+    {
+      "id": 1765000395961,
+      "fullname": "vrushali jadhav",
+      "email": "vrushali123@gmail.com",
+      "mobile": "8010333958",
+      "password": "1234567",
+      "file": "1765000395959-195072.png"
+    }
+  ]
+}
+
